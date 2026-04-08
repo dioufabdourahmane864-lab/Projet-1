@@ -1,0 +1,205 @@
+ body {
+    background-color: #e6ecf0;
+    /* couleur de fond de la page */
+    font-family: Arial, sans-serif;
+    /* police */
+}
+
+.card {
+    background: white;
+    /* couleur de la carte */
+    width: 300px;
+    /* largeur de la carte */
+    margin: 100px auto;
+    /* centre la carte horizontalement et avec un espace en haut */
+    padding: 20px;
+    /* espace à l'intérieur de la carte */
+    border-radius: 15px;
+    /* coins arrondis */
+    text-align: center;
+    /* texte centré */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    /* ombre pour effet relief */
+}
+
+img {
+    width: 100px;
+    /* largeur de l'image */
+    height: 100px;
+    /* hauteur de l'image */
+    border-radius: 50%;
+    /* image ronde */
+}
+
+h1 {
+    margin: 10px 0;
+    /* espace autour du titre */
+}
+
+p {
+    color: gray;
+    /* couleur du texte de la bio */
+}
+
+button {
+    background-color: #007bff;
+    /* couleur du bouton */
+    color: white;
+    /* texte blanc */
+    border: none;
+    /* pas de bordure */
+    padding: 10px 15px;
+    /* taille du bouton */
+    border-radius: 8px;
+    /* coins arrondis */
+    cursor: pointer;
+    /* curseur en main */
+    font-size: 16px;
+    /* taille du texte du bouton */
+}
+
+button:hover {
+    background-color: #0056b3;
+    /* couleur quand on passe la souris dessus */
+    
+} 
+section{
+    text-align: center;
+}
+h2{
+    text-align: center;
+
+}
+ label{
+    width: 300px;
+        /* largeur de la carte */
+        margin: 300px auto;
+        /* centre la carte horizontalement et avec un espace en haut */
+        padding: 5px;
+        /* espace à l'intérieur de la carte */
+        border-radius: 15px;
+        /* coins arrondis */
+        text-align: center;
+        /* texte centré */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+input{
+    width: 300px;
+        /* largeur de la carte */
+        margin: 10px auto;
+        /* centre la carte horizontalement et avec un espace en haut */
+        padding: 5px;
+        /* espace à l'intérieur de la carte */
+        border-radius: 15px;
+        /* coins arrondis */
+        text-align: center;
+        /* texte centré */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+select{
+    border: none;
+        /* pas de bordure */
+        padding: 10px 15px;
+        /* taille du bouton */
+        border-radius: 8px;
+        /* coins arrondis */
+        cursor: pointer;
+        /* curseur en main */
+        font-size: 16px;
+        /* taille du texte du bouton */
+}
+footer{
+    border: none;
+        /* pas de bordure */
+        padding: 10px 15px;
+     /* taille du bouton  */
+        border-radius: 8px;
+        /* coins arrondis */
+        cursor: pointer;
+        /* curseur en main */
+        font-size: 16px;
+        /* taille du texte du bouton */
+} 
+
+form{
+    text-align: center;
+    border: 3px dashed rgb(2, 61, 74);
+    border-radius: 30px;
+    padding: 15px;
+
+    /* C LA CAGE AUTOURE */
+   }
+   header {
+       background-color: #007B5E;
+       color: white;
+       text-align: center;
+       padding: 15px;
+   }
+
+   .container {
+       width: 90%;
+       margin: 20px auto;
+   }
+
+   .ard{
+       background: white;
+       padding: 15px;
+       margin: 10px 0;
+       border-radius: 10px;
+       box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+   }
+
+   .ard h3 {
+       margin: 0;
+       color: #007B5E;
+   }
+
+   .btn {
+       display: inline-block;
+       margin-top: 10px;
+       padding: 8px 12px;
+       background-color: #007B5E;
+       color: white;
+       text-decoration: none;
+       border-radius: 5px;
+   }
+
+   .btn:hover {
+       background-color: #005f47;
+   }
+
+   section{
+    display: flex;
+    align-items: center;
+   }
+   #section-images {
+       display: flex;
+       justify-content: space-around ;
+       /* centre horizontalement */
+       align-items: center;
+       /* gap: 300px; */
+       /* espace entre les blocs */
+       flex-wrap: wrap;
+       /* passe à la ligne si petit écran */
+       padding: 20px;
+   }
+
+   .section-images{
+       text-align: center;
+       /* centre le texte et l'image */
+   }
+
+   .section-images {
+       font-size: 18px;
+       margin-bottom: 10px;
+   }
+
+   .section-images{
+       width: 200px;
+       height: auto;
+       border-radius: 10px;
+   }
+   button{
+    
+   }
+   
